@@ -12,12 +12,20 @@ customer cohort analysis in **Python (pandas)**, and presents the results as cha
 5. How do customers pay?
 
 ## Key findings
-<!-- After running the analysis, copy the bullets from output/summary.md here
-     and add 2-3 recommendations in your own words. -->
-- ...
+- **Revenue:** 15.4M BRL from 96,478 delivered orders (Sep 2016 to Aug 2018), average order value **159.83 BRL**.
+- **Growth:** monthly revenue grew from about 127k BRL (Jan 2017) to over 1M BRL in 2018, then plateaued at 1.0 to 1.1M per month.
+- **Peak:** November 2017 (Black Friday) was the best month with **1.15M BRL**.
+- **Categories:** health & beauty (1.23M BRL), watches & gifts (1.17M) and bed, bath & table (1.02M) lead. Watches & gifts has the highest average item price (199 BRL).
+- **Retention is the biggest problem:** only **3.0%** of 93,358 customers ever placed a second order, and fewer than 1% of each monthly cohort buys again in any later month.
+- **Geography:** São Paulo state brings **37.4%** of revenue; the top 3 states (SP, RJ, MG) bring over 60%.
+- **Delivery drives satisfaction:** 8% of orders arrived late, and they average **2.57** stars vs **4.29** for on-time orders.
+- **Payments:** 75% of orders are paid by credit card, on average in 3.5 installments; boleto (bank slip) is second with 19%.
 
 **Recommendations**
-- ...
+1. **Invest in repeat purchases.** With a 3% repeat rate, even small gains matter: post-purchase emails, discounts on the second order and a loyalty program.
+2. **Cut late deliveries.** Late orders lose about 1.7 stars on average. Set more realistic delivery estimates and monitor sellers and carriers with high late rates.
+3. **Plan for seasonal peaks.** Prepare stock, logistics and marketing for Black Friday, the strongest month of the year.
+4. **Grow outside São Paulo.** Revenue is concentrated in the Southeast; targeted campaigns and faster shipping could unlock other regions.
 
 ## Charts
 | | |
@@ -27,7 +35,6 @@ customer cohort analysis in **Python (pandas)**, and presents the results as cha
 
 ![Cohort retention](output/05_cohort_retention.png)
 
-**Interactive dashboard:** [Looker Studio link](#) <!-- add your link -->
 
 ## Project structure
 ```
